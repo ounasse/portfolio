@@ -1,0 +1,486 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "certificates": "Certificates",
+    "contact": "Contact",
+    "articles": "Articles",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+
+  "home": {
+    "title": "Full Stack Web Developer",
+    "description": "I build modern and high-performance web applications.",
+    "hello": "Hi, I'm",
+    "downloadCV": "Download CV",
+    "profile": "Profile",
+
+    "edit": "Edit Home",
+
+    "firstName": "First Name",
+    "lastName": "Last Name",
+
+    "specialtyFr": "Specialty (French)",
+    "specialtyEn": "Specialty (English)",
+
+    "descriptionFr": "Description (French)",
+    "descriptionEn": "Description (English)",
+
+    "image": "Profile Image",
+
+    "cv": "PDF CV",
+    "cvFr": "French CV",
+    "cvEn": "English CV",
+
+    "updated": "Home updated successfully"
+  },
+
+  "settings": {
+    "title": "Settings",
+    "save": "Save Changes",
+    "changePassword": "Change Password"
+  },
+
+  "forgot": {
+    "title": "Forgot Password",
+    "email": "Your Email Address",
+    "send": "Send Reset Link",
+    "success": "A password reset link has been sent to your email.",
+    "emailSent": "Email sent successfully. Please check your inbox.",
+    "back": "Back to Login"
+  },
+
+  "login": {
+    "title": "Administrator Login",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign In",
+    "forgot": "Forgot Password?",
+    "denied": "Access Denied",
+    "error": "Login Failed",
+    "showPassword": "Show Password",
+    "hidePassword": "Hide Password"
+  },
+
+  "reset": {
+    "title": "New Password",
+    "password": "New Password",
+    "submit": "Update Password",
+    "success": "Password changed successfully"
+  },
+
+  "profile": {
+    "languages": "Languages",
+    "edit": "Edit Profile",
+    "downloadCV": "Download CV"
+  },
+
+  "changePassword": {
+    "title": "Change Password",
+    "old": "Current Password",
+    "new": "New Password",
+    "confirm": "Confirm New Password",
+    "submit": "Update Password",
+    "confirmError": "Password confirmation does not match.",
+    "success": "Password changed successfully"
+  },
+
+"articles": {
+
+    "title": "Articles",
+
+    "read": "Read More",
+
+    "search": "Search an Article",
+
+    "back": "Back to Articles",
+
+    "manage": "Manage Articles",
+
+
+    "add": "Add Article",
+
+    "edit": "Edit",
+
+    "delete": "Delete",
+
+    "view": "View",
+
+    "save": "Save",
+
+
+
+    "empty": "No articles available.",
+
+    "noArticles": "No articles found.",
+
+    "notFound": "Article not found.",
+
+
+
+    "confirmDelete": "Do you want to delete this article?",
+
+
+
+    "added": "Article added successfully.",
+
+    "updated": "Article updated successfully.",
+
+    "deleted": "Article deleted successfully.",
+
+
+
+
+    "addFr": "French Title",
+
+    "addEn": "English Title",
+
+
+
+    "titleFr": "French Title",
+
+    "titleEn": "English Title",
+
+
+
+    "contentFr": "French Content",
+
+    "contentEn": "English Content",
+
+
+
+    "mainImage": "Main Image",
+
+    "changeImage": "Change Main Image",
+
+
+
+    "imageFr": "French Image",
+
+    "imageEn": "English Image",
+
+
+
+    "modify": "Edit Article",
+
+
+
+
+    "table": "Table",
+
+    "row": "Row",
+
+    "column": "Column",
+
+
+    "addRow": "Add Row",
+
+    "deleteRow": "Delete Row",
+
+    "addColumn": "Add Column",
+
+    "deleteColumn": "Delete Column",
+
+
+
+    "removeTable": "Remove Table",
+
+    "deleteTable": "Delete Table",
+
+
+
+
+    "textImage": "Text Image",
+
+    "uploadImage": "Upload Image",
+
+
+
+    "bold": "Bold",
+
+    "italic": "Italic",
+
+    "fontSize": "Font Size",
+
+    "color": "Text Color",
+
+    "updateError": "Error updating article",
+    "imageUploaded": "Image uploaded successfully",
+
+    "alignLeft": "Align Left",
+
+    "alignCenter": "Align Center",
+        "link": "Article Link",
+        
+
+    "alignRight": "Align Right",
+    "admin":"Administrator",
+    "articleLink":"Article link",
+    "openFile":"Open file",
+
+  "file": "PDF / Word / TXT File",
+    "author": "Author",
+
+
+    "french": "French",
+
+    "english": "English",
+
+
+    "loading": "Loading..."
+
+},
+    "certificates": {
+    "title": "My Certificates",
+    "manage": "Manage Certificates",
+    "add": "Add Certificate",
+    "edit": "Edit Certificate",
+    "delete": "Delete",
+
+    "titleFr": "French Title",
+    "titleEn": "English Title",
+
+    "organizationFr": "French Organization",
+    "organizationEn": "English Organization",
+
+    "issueDate": "Issue Date",
+
+    "image": "Image",
+    "pdf": "Certificate PDF",
+
+    "currentImage": "Current Image",
+    "newImage": "New Image",
+
+    "currentPdf": "Current PDF",
+    "newPdf": "New PDF",
+
+    "view": "📄 View Certificate",
+
+    "save": "Save",
+
+    "empty": "No certificates available.",
+
+    "confirmDelete": "Do you want to delete this certificate?",
+
+    "added": "Certificate added successfully.",
+    "updated": "Certificate updated successfully.",
+    "deleted": "Certificate deleted successfully."
+  },
+
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Feel free to contact me for any questions or collaboration.",
+    "name": "Full Name",
+    "email": "Email Address",
+    "subject": "Subject",
+    "message": "Your Message",
+    "send": "Send",
+    "sending": "Sending...",
+    "sent": "Message sent successfully.",
+    "error": "An error occurred while sending the message."
+  },
+
+  "dashboard": {
+    "title": "Dashboard",
+
+    "admin": "Administrator",
+
+    "profile": "My Profile",
+    "settings": "Settings",
+
+    "projects": "Projects",
+    "articles": "Articles",
+    "messages": "Messages",
+    "certificates": "Certificates",
+    "experiences": "Experiences",
+
+    "totalProjects": "Total Projects",
+    "totalArticles": "Total Articles",
+    "totalMessages": "Total Messages",
+    "totalCertificates": "Total Certificates",
+    "totalExperiences": "Total Experiences",
+
+    "manageArticles": "Manage Articles",
+    "manageMessages": "Manage Messages",
+
+    "statistics": "Statistics",
+    "welcome": "Welcome"
+  },
+
+  "admin": {
+    "title": "Administrator",
+    "settings": "Settings"
+  },
+
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+
+  "common": {
+    "loading": "Loading...",
+    "success": "Success",
+    "error": "Error",
+    "cancel": "Cancel",
+    "yes": "Yes",
+    "no": "No",
+    "save": "Save"
+  },
+
+  "loading": {
+    "text": "Loading..."
+  },
+
+
+"messages": {
+  "manage": "Manage Messages",
+  "empty": "No messages available",
+  "markRead": "Mark as Read",
+  "reply": "Reply",
+  "delete": "Delete",
+  "deleted": "Message deleted successfully",
+  "confirmDelete": "Are you sure you want to delete this message?"
+},
+
+"experience": {
+  "title": "Experience",
+  "manage": "Manage Experiences",
+  "add": "Add Experience",
+  "edit": "Edit Experience",
+  "delete": "Delete",
+  "save": "Save",
+
+  "titleFr": "French Job Title",
+  "titleEn": "English Job Title",
+
+  "companyFr": "French Company Name",
+  "companyEn": "English Company Name",
+
+  "descriptionFr": "French Description",
+  "descriptionEn": "English Description",
+
+  "position": "Position",
+  "company": "Company",
+  "location": "Location",
+
+  "startDate": "Start Date",
+  "endDate": "End Date",
+
+  "current": "Current Position",
+  "present": "Present",
+
+  "french": "French",
+  "english": "English",
+
+  "empty": "No experience available.",
+  "added": "Experience added successfully.",
+  "updated": "Experience updated successfully.",
+  "deleted": "Experience deleted successfully.",
+  "confirmDelete": "Are you want to delete this experience?"
+},
+"notFound": {
+  "title": "Page Not Found",
+  "description": "Sorry, the page you are looking for does not exist.",
+  "button": "Back to Home"
+},
+"projects": {
+  "title": "Projects",
+  "manage": "Manage Projects",
+  "all": "All",
+  "search": "🔍 Search a project...",
+  "empty": "No projects found.",
+  "details": "Details",
+  "demo": "Live Demo",
+  "github": "GitHub",
+  "pdf": "PDF",
+  "video": "Video",
+
+  "add": "Add Project",
+  "edit": "Edit Project",
+  "delete": "Delete",
+  "save": "Save",
+  "view": "View",
+
+  "titleFr": "French Title",
+  "titleEn": "English Title",
+
+  "descriptionFr": "French Description",
+  "descriptionEn": "English Description",
+
+  "technologies": "Technologies",
+
+  "image": "Project Image",
+  "mainImage": "Main Image",
+
+  "currentImage": "Current Image",
+  "newImage": "New Image",
+
+  "gallery": "Image Gallery",
+  "currentGallery": "Current Gallery",
+  "newGallery": "Add Images",
+
+  "githubLink": "GitHub Link",
+  "demoLink": "Demo Link",
+
+  "pdfFile": "PDF File",
+  "currentPdf": "Current PDF",
+  "newPdf": "New PDF",
+  "openPdf": "Open PDF",
+
+  "videoFile": "Video File",
+  "currentVideo": "Current Video",
+  "newVideo": "New Video",
+
+  "preview": "Preview",
+
+  "added": "Project added successfully.",
+  "updated": "Project updated successfully.",
+  "deleted": "Project deleted successfully.",
+
+  "confirmDelete": "Do you want to delete this project?",
+
+  "adding": "Adding...",
+
+  "french": "French",
+  "english": "English",
+  "back": "Back",
+"description": "Description",
+"documentation": "Documentation",
+"visitDemo": "Visit Demo",
+"related": "Related Projects"
+},
+"about": {
+  "title": "About Me",
+  "edit": "Edit About",
+  "info": "Information",
+
+  "email": "Email",
+  "phone": "Phone",
+  "address": "Address",
+  "languages": "Languages",
+  "social": "Social Links",
+
+  "diplomaFr": "French Diploma",
+  "diplomaEn": "English Diploma",
+
+  "descriptionFr": "French Description",
+  "descriptionEn": "English Description",
+
+  "french": "French",
+  "english": "English",
+
+  "save": "Save",
+  "updated": "About updated successfully"
+},
+
+"footer": {
+  "navigation": "Navigation",
+  "follow": "Follow Me",
+  "copyright": "All rights reserved.",
+  "createdBy": "Created by BOULAACHE Karima"
+}
+}

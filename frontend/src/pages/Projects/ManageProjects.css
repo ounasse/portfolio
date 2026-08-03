@@ -1,0 +1,506 @@
+/* ================= MANAGE PROJECTS ================= */
+
+
+.manage-projects{
+
+    max-width:1200px;
+
+    margin:6rem auto;
+
+    padding:3rem;
+
+}
+
+
+
+/* TITLE */
+
+.manage-projects h1{
+
+    text-align:center;
+
+    font-size:3.5rem;
+
+    color:var(--main-color);
+
+    margin-bottom:3rem;
+
+}
+
+
+
+
+
+/* ADD BUTTON */
+
+.add-btn{
+
+    display:inline-block;
+
+    padding:1.3rem 2.5rem;
+
+    background:var(--main-color);
+
+    color:white;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    font-size:1.6rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+    margin-bottom:3rem;
+
+}
+
+
+
+.add-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px var(--main-color);
+
+}
+
+
+
+
+
+/* CONTAINER */
+
+
+.projects-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:2.5rem;
+
+}
+
+
+
+
+
+/* CARD */
+
+
+.project-card{
+
+    background:var(--second-bg-color);
+
+    padding:2rem;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+
+    transition:.3s;
+
+}
+
+
+
+.project-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+
+/* IMAGE */
+
+
+.project-image{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:1.5rem;
+
+}
+
+
+
+
+
+/* TITLE */
+
+
+.project-card h2{
+
+    color:var(--main-color);
+
+    font-size:2.2rem;
+
+    margin-bottom:1rem;
+
+}
+
+
+
+
+
+/* TEXT */
+
+
+.project-card p{
+
+    color:var(--text-color);
+
+    font-size:1.5rem;
+
+    line-height:1.6;
+
+}
+
+
+
+
+
+/* DATE */
+
+
+.date{
+
+    opacity:.7;
+
+    font-size:1.3rem!important;
+
+}
+
+
+
+
+
+/* TECHNOLOGIES */
+
+
+.technologies{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin:1.5rem 0;
+
+}
+
+
+
+.technologies span{
+
+    padding:.7rem 1.3rem;
+
+    background:var(--main-color);
+
+    color:white;
+
+    border-radius:20px;
+
+    font-size:1.3rem;
+
+}
+
+
+
+
+
+/* VIDEO */
+
+
+.project-video{
+
+    width:100%;
+
+    border-radius:15px;
+
+    margin:1.5rem 0;
+
+}
+
+
+
+
+
+/* FILES */
+
+
+.files{
+
+    display:flex;
+
+    gap:1rem;
+
+    flex-wrap:wrap;
+
+    margin:1.5rem 0;
+
+}
+
+
+
+.files a{
+
+    padding:1rem 2rem;
+
+    background:var(--main-color);
+
+    color:white;
+
+    border-radius:20px;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+
+.files a:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+
+/* ACTIONS */
+
+
+.actions{
+
+    display:flex;
+
+    gap:1rem;
+
+    margin-top:2rem;
+
+}
+
+
+
+
+
+.edit-btn,
+.delete-btn{
+
+    flex:1;
+
+    padding:1.2rem;
+
+    border:none;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    text-align:center;
+
+    font-size:1.5rem;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+
+
+
+
+.edit-btn{
+
+    background:var(--main-color);
+
+    color:white;
+
+}
+
+
+
+
+
+.delete-btn{
+
+    background:#e74c3c;
+
+    color:white;
+
+}
+
+
+
+
+
+.edit-btn:hover,
+.delete-btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* EMPTY */
+
+
+.manage-projects h3{
+
+    text-align:center;
+
+    font-size:2rem;
+
+    color:var(--text-color);
+
+}
+
+
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+.light .project-card{
+
+    background:#fff;
+
+    border:1px solid #e5e5e5;
+
+}
+
+
+
+
+
+.light .project-card p{
+
+    color:#333;
+
+}
+
+
+
+
+
+/* ================= DARK MODE ================= */
+
+
+.dark .project-card{
+
+    background:#1f242d;
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+
+
+
+
+.dark .project-card p{
+
+    color:#ddd;
+
+}
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:768px){
+
+
+.manage-projects{
+
+    padding:2rem;
+
+    margin:3rem auto;
+
+}
+
+
+
+.manage-projects h1{
+
+    font-size:2.8rem;
+
+}
+
+
+
+.projects-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.actions{
+
+    flex-direction:column;
+
+}
+
+
+
+.add-btn{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+
+}
+.add-btn{
+
+    background:var(--main-color);
+
+}
+
+
+.add-btn:hover{
+
+    background:var(--main-color);
+
+    box-shadow:0 0 20px var(--main-color);
+
+}
+.add-btn,
+.add-btn:hover{
+
+    background:var(--main-color) !important;
+
+    color:white !important;
+
+}

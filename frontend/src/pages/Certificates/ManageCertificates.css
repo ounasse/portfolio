@@ -1,0 +1,500 @@
+/* ================= MANAGE CERTIFICATES ================= */
+
+
+.manage-certificates{
+
+    width:90%;
+
+    margin:6rem auto;
+
+    padding:3rem;
+
+    background:var(--second-bg-color);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 10px 30px var(--shadow);
+
+    animation:fadeIn .5s ease;
+
+}
+
+
+
+/* TITLE */
+
+
+.manage-certificates h1{
+
+    text-align:center;
+
+    font-size:3.5rem;
+
+    color:var(--main-color);
+
+    margin-bottom:3rem;
+
+}
+
+
+
+/* ADD BUTTON */
+
+
+.add-btn{
+
+    display:inline-block;
+
+    margin-bottom:3rem;
+
+    padding:1.2rem 2.5rem;
+
+    background:var(--main-color);
+
+    color:white;
+
+    border-radius:30px;
+
+    font-size:1.6rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+
+.add-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px var(--main-color);
+
+}
+
+
+
+/* EMPTY */
+
+
+.manage-certificates h3{
+
+    text-align:center;
+
+    color:var(--text-color);
+
+    font-size:2rem;
+
+}
+
+
+
+/* CARD */
+
+
+.certificate-card{
+
+
+    background:var(--card-color);
+
+    border-radius:20px;
+
+    padding:2.5rem;
+
+    margin-bottom:3rem;
+
+    box-shadow:0 10px 25px var(--shadow);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+
+}
+
+
+
+.certificate-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+/* IMAGE */
+
+
+.certificate-card img{
+
+
+    width:250px;
+
+    height:160px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:2rem;
+
+
+}
+
+
+
+/* TEXT */
+
+
+.certificate-card h2{
+
+
+    color:var(--text-color);
+
+    font-size:2.3rem;
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+.certificate-card h3{
+
+
+    color:var(--main-color);
+
+    font-size:1.7rem;
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+.certificate-card p{
+
+
+    color:#999;
+
+    font-size:1.5rem;
+
+}
+
+
+
+/* ACTIONS */
+
+
+.actions{
+
+
+    display:flex;
+
+    gap:1.5rem;
+
+    margin-top:2rem;
+
+    flex-wrap:wrap;
+
+
+}
+
+
+
+/* BUTTONS */
+
+
+.edit-btn,
+.delete-btn{
+
+
+    padding:1rem 2.5rem;
+
+    border-radius:30px;
+
+    color:white;
+
+    font-size:1.5rem;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    border:none;
+
+}
+
+
+
+/* EDIT */
+
+
+.edit-btn{
+
+
+    background:#3498db;
+
+
+}
+
+
+
+.edit-btn:hover{
+
+
+    transform:translateY(-4px);
+
+    box-shadow:0 0 15px #3498db;
+
+
+}
+
+
+
+/* DELETE */
+
+
+.delete-btn{
+
+
+    background:#e74c3c;
+
+
+}
+
+
+
+.delete-btn:hover{
+
+
+    transform:translateY(-4px);
+
+    box-shadow:0 0 15px #e74c3c;
+
+
+}
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+.light .manage-certificates{
+
+    background:#fff;
+
+}
+
+
+
+.light .certificate-card{
+
+    background:#fff;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.light .certificate-card h2{
+
+    color:#222;
+
+}
+
+
+
+.light .certificate-card p{
+
+    color:#666;
+
+}
+
+
+
+
+
+/* ================= DARK MODE ================= */
+
+
+.dark .manage-certificates{
+
+    background:#1f242d;
+
+}
+
+
+
+.dark .certificate-card{
+
+    background:#323946;
+
+}
+
+
+
+.dark .certificate-card h2{
+
+    color:white;
+
+}
+
+
+
+/* ================= ANIMATION ================= */
+
+
+@keyframes fadeIn{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+/* ================= MEDIA ================= */
+
+
+@media(max-width:768px){
+
+
+    .manage-certificates{
+
+
+        width:95%;
+
+        margin:3rem auto;
+
+        padding:2rem;
+
+
+    }
+
+
+
+    .manage-certificates h1{
+
+
+        font-size:2.8rem;
+
+
+    }
+
+
+
+    .certificate-card{
+
+
+        text-align:center;
+
+
+    }
+
+
+
+    .certificate-card img{
+
+
+        width:100%;
+
+        height:200px;
+
+
+    }
+
+
+
+    .actions{
+
+
+        flex-direction:column;
+
+
+    }
+
+
+
+    .edit-btn,
+    .delete-btn{
+
+
+        width:100%;
+
+        text-align:center;
+
+
+    }
+
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+    .manage-certificates{
+
+
+        padding:1.5rem;
+
+
+    }
+
+
+
+    .manage-certificates h1{
+
+
+        font-size:2.4rem;
+
+
+    }
+
+
+
+    .certificate-card h2{
+
+
+        font-size:1.8rem;
+
+
+    }
+
+
+
+    .certificate-card h3{
+
+
+        font-size:1.5rem;
+
+
+    }
+
+
+}

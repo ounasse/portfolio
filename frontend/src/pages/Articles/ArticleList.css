@@ -1,0 +1,811 @@
+/* ================= ARTICLE LIST ================= */
+
+
+.article-list{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:10rem auto 5rem;
+
+    animation:fadeIn .5s ease;
+
+}
+
+
+
+
+
+/* ================= TITLE ================= */
+
+
+.article-list h1{
+
+    text-align:center;
+
+    font-size:4rem;
+
+    color:var(--main-color);
+
+    margin-bottom:3rem;
+
+}
+
+
+
+
+
+/* ================= SEARCH ================= */
+
+
+.search-input{
+
+    width:100%;
+
+    padding:1.5rem 2rem;
+
+    border-radius:30px;
+
+    margin-bottom:4rem;
+
+
+    background:var(--second-bg-color);
+
+    color:var(--text-color);
+
+
+    border:1px solid rgba(255,255,255,.15);
+
+    font-size:1.6rem;
+
+}
+
+
+
+.search-input::placeholder{
+
+    color:#999;
+
+}
+
+
+
+.search-input:focus{
+
+    outline:none;
+
+    border-color:var(--main-color);
+
+    box-shadow:0 0 15px rgba(0,171,240,.3);
+
+}
+
+
+
+
+
+/* ================= GRID ================= */
+
+
+.article-grid{
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:3rem;
+
+}
+
+
+
+
+
+/* ================= CARD ================= */
+
+
+.article-card{
+
+
+    background:var(--card-color);
+
+
+    border-radius:20px;
+
+
+    overflow:hidden;
+
+
+    box-shadow:0 10px 30px var(--shadow);
+
+
+    border:1px solid rgba(255,255,255,.08);
+
+
+    transition:.35s;
+
+
+    display:flex;
+
+    flex-direction:column;
+
+
+}
+
+
+
+.article-card:hover{
+
+
+    transform:translateY(-8px);
+
+
+}
+
+
+
+
+
+
+
+/* ================= IMAGE ================= */
+
+
+.article-image{
+
+
+    width:100%;
+
+
+    height:250px;
+
+
+    object-fit:cover;
+
+
+}
+
+
+
+
+
+
+/* ================= CONTENT ================= */
+
+
+.article-content{
+
+
+    padding:2rem;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    flex:1;
+
+
+}
+
+
+
+
+
+.article-content h2{
+
+
+    font-size:2.3rem;
+
+
+    color:var(--main-color);
+
+
+    margin-bottom:1rem;
+
+
+    word-break:break-word;
+
+
+}
+
+
+
+
+.article-content p{
+
+
+    font-size:1.5rem;
+
+
+    color:var(--text-color);
+
+
+    opacity:.8;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+.author{
+
+
+    color:var(--main-color)!important;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+
+
+/* ================= LINKS ================= */
+
+
+.article-link,
+.article-file{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    width:100%;
+
+
+    padding:1.2rem;
+
+
+    margin-top:1rem;
+
+
+    border-radius:25px;
+
+
+    color:white;
+
+
+    font-size:1.5rem;
+
+
+    font-weight:600;
+
+
+    text-decoration:none;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+
+
+
+/* LINKEDIN */
+
+
+.article-link{
+
+
+    background:#0a66c2;
+
+
+}
+
+
+
+.article-link:hover{
+
+
+    background:#004182;
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:0 8px 20px rgba(10,102,194,.4);
+
+
+}
+
+
+
+
+
+
+
+/* PDF FILE */
+
+
+.article-file{
+
+
+    background:#e74c3c;
+
+
+}
+
+
+
+.article-file:hover{
+
+
+    background:#c0392b;
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:0 8px 20px rgba(231,76,60,.4);
+
+
+}
+
+
+
+
+
+
+
+/* ================= READ BUTTON ================= */
+
+
+.read-btn{
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    margin-top:2rem;
+
+
+    padding:1.2rem;
+
+
+    border-radius:30px;
+
+
+    background:var(--main-color);
+
+
+    color:white;
+
+
+    font-size:1.5rem;
+
+
+    font-weight:600;
+
+
+    text-decoration:none;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.read-btn:hover{
+
+
+    transform:translateY(-4px);
+
+
+    box-shadow:0 0 20px var(--main-color);
+
+
+}
+
+
+
+
+
+
+
+/* ================= PAGINATION ================= */
+
+
+.pagination{
+
+
+    margin-top:5rem;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    gap:1rem;
+
+
+    flex-wrap:wrap;
+
+
+}
+
+
+
+.pagination button{
+
+
+    width:45px;
+
+
+    height:45px;
+
+
+    border-radius:50%;
+
+
+    background:var(--card-color);
+
+
+    color:var(--text-color);
+
+
+    cursor:pointer;
+
+
+    font-size:1.5rem;
+
+
+    border:1px solid rgba(255,255,255,.15);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+.pagination button:hover,
+.pagination button.active{
+
+
+    background:var(--main-color);
+
+
+    color:white;
+
+
+}
+
+
+
+
+.pagination button:disabled{
+
+
+    opacity:.4;
+
+    cursor:not-allowed;
+
+
+}
+
+
+
+
+
+
+
+/* ================= LIGHT THEME ================= */
+
+
+.light .article-card,
+.light .search-input{
+
+
+    background:#fff;
+
+
+    border:1px solid #ddd;
+
+
+}
+
+
+
+.light .article-content p{
+
+
+    color:#444;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= DARK THEME ================= */
+
+
+.dark .article-card,
+.dark .search-input{
+
+
+    background:#1f242d;
+
+
+}
+
+
+
+
+
+/* ================= ANIMATION ================= */
+
+
+@keyframes fadeIn{
+
+
+    from{
+
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+
+    }
+
+
+    to{
+
+
+        opacity:1;
+
+        transform:translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= LAPTOP ================= */
+
+
+@media(max-width:1200px){
+
+
+    .article-grid{
+
+
+        grid-template-columns:repeat(2,1fr);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ================= DEMI SCREEN / TABLET ================= */
+
+
+@media(max-width:900px){
+
+
+    .article-list{
+
+
+        width:95%;
+
+
+    }
+
+
+
+    .article-grid{
+
+
+        grid-template-columns:repeat(2, minmax(280px,1fr));
+
+
+        gap:2rem;
+
+
+    }
+
+
+
+    .article-content h2{
+
+
+        font-size:2rem;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:650px){
+
+
+    .article-list{
+
+
+        width:95%;
+
+
+        margin-top:8rem;
+
+
+    }
+
+
+
+    .article-list h1{
+
+
+        font-size:2.8rem;
+
+
+    }
+
+
+
+
+    .article-grid{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+
+    .article-image{
+
+
+        height:220px;
+
+
+    }
+
+
+
+    .article-content{
+
+
+        padding:1.5rem;
+
+
+    }
+
+
+
+    .article-content h2{
+
+
+        font-size:1.8rem;
+
+
+    }
+
+
+
+    .pagination button{
+
+
+        width:40px;
+
+        height:40px;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ================= SMALL PHONE ================= */
+
+
+@media(max-width:400px){
+
+
+
+    .article-list h1{
+
+
+        font-size:2.3rem;
+
+
+    }
+
+
+
+    .article-image{
+
+
+        height:180px;
+
+
+    }
+
+
+
+    .article-content p{
+
+
+        font-size:1.3rem;
+
+
+    }
+
+
+}

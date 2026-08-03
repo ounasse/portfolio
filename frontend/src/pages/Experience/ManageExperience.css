@@ -1,0 +1,469 @@
+/* ================= MANAGE EXPERIENCE ================= */
+
+
+.manage-experience{
+
+    max-width:1100px;
+
+    margin:6rem auto;
+
+    padding:3rem;
+
+}
+
+
+
+/* HEADER */
+
+
+.manage-experience .header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:4rem;
+
+}
+
+
+
+.manage-experience h1{
+
+    font-size:3.5rem;
+
+    color:var(--main-color);
+
+}
+
+
+
+
+
+/* ADD BUTTON */
+
+
+.add-btn{
+
+    background:var(--main-color);
+
+    color:white;
+
+    padding:1.2rem 2.5rem;
+
+    border-radius:30px;
+
+    font-size:1.6rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+
+
+.add-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px var(--main-color);
+
+}
+
+
+
+
+
+/* EMPTY */
+
+
+.manage-experience>p{
+
+    text-align:center;
+
+    color:var(--text-color);
+
+    font-size:1.8rem;
+
+}
+
+
+
+
+
+/* CARD */
+
+
+.manage-experience .experience-card{
+
+    background:var(--second-bg-color);
+
+    padding:2.5rem;
+
+    margin-bottom:2.5rem;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 10px 30px var(--shadow);
+
+    transition:.3s;
+
+    animation:fadeIn .5s ease;
+
+}
+
+
+
+.manage-experience .experience-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+
+
+/* TEXT */
+
+
+.experience-card h2{
+
+    font-size:2.5rem;
+
+    color:var(--main-color);
+
+    margin-bottom:1rem;
+
+}
+
+
+
+.experience-card h3{
+
+    font-size:2rem;
+
+    color:var(--text-color);
+
+    margin-bottom:1rem;
+
+}
+
+
+
+.experience-card p{
+
+    font-size:1.6rem;
+
+    color:var(--text-color);
+
+    margin:1rem 0;
+
+}
+
+
+
+
+
+/* ACTIONS */
+
+
+.actions{
+
+    display:flex;
+
+    gap:1.5rem;
+
+    margin-top:2rem;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.actions a,
+.actions button{
+
+    padding:1rem 2rem;
+
+    border-radius:25px;
+
+    color:white;
+
+    font-size:1.5rem;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+/* EDIT */
+
+
+.edit-btn{
+
+    background:#3498db;
+
+}
+
+
+
+.edit-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 5px 15px #3498db;
+
+}
+
+
+
+
+
+/* DELETE */
+
+
+.delete-btn{
+
+    background:#e74c3c;
+
+}
+
+
+
+.delete-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 5px 15px #e74c3c;
+
+}
+
+
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+.light .manage-experience .experience-card{
+
+    background:#fff;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.light .experience-card h3,
+.light .experience-card p{
+
+    color:#222;
+
+}
+
+
+
+
+
+/* ================= DARK MODE ================= */
+
+
+.dark .manage-experience .experience-card{
+
+    background:#1f242d;
+
+}
+
+
+
+.dark .experience-card h3,
+.dark .experience-card p{
+
+    color:#ededed;
+
+}
+
+
+
+
+
+/* ================= ANIMATION ================= */
+
+
+@keyframes fadeIn{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* ================= TABLET ================= */
+
+
+@media(max-width:768px){
+
+
+    .manage-experience{
+
+        padding:2rem;
+
+        margin:4rem auto;
+
+    }
+
+
+
+    .manage-experience .header{
+
+        flex-direction:column;
+
+        gap:2rem;
+
+        align-items:stretch;
+
+    }
+
+
+
+    .manage-experience h1{
+
+        font-size:3rem;
+
+        text-align:center;
+
+    }
+
+
+
+    .add-btn{
+
+        text-align:center;
+
+        width:100%;
+
+    }
+
+
+
+    .experience-card{
+
+        padding:2rem;
+
+    }
+
+
+
+    .experience-card h2{
+
+        font-size:2rem;
+
+    }
+
+
+
+    .experience-card h3{
+
+        font-size:1.7rem;
+
+    }
+
+
+
+}
+
+
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:450px){
+
+
+    .manage-experience{
+
+        padding:1.5rem;
+
+    }
+
+
+
+    .manage-experience h1{
+
+        font-size:2.5rem;
+
+    }
+
+
+
+    .experience-card{
+
+        padding:1.5rem;
+
+        border-radius:15px;
+
+    }
+
+
+
+    .experience-card p{
+
+        font-size:1.4rem;
+
+    }
+
+
+
+    .actions{
+
+        flex-direction:column;
+
+    }
+
+
+
+    .actions a,
+    .actions button{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+
+}

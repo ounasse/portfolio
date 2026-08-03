@@ -1,0 +1,716 @@
+/* ==================================================
+   NAVBAR PROFESSIONAL CSS
+================================================== */
+
+
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ================= NAVBAR ================= */
+
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+
+    padding:1.5rem 7%;
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+    background:rgba(8,27,41,.65);
+
+
+    backdrop-filter:blur(20px);
+
+
+    -webkit-backdrop-filter:blur(20px);
+
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+
+    z-index:999;
+
+
+    transition:.4s ease;
+
+}
+
+
+
+.navbar.scrolled{
+
+
+    padding:1rem 7%;
+
+
+    background:rgba(8,27,41,.92);
+
+
+    box-shadow:
+
+    0 10px 40px rgba(0,0,0,.35);
+
+
+}
+
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+body.light .navbar{
+
+
+    background:rgba(255,255,255,.75);
+
+
+    border-bottom:
+
+    1px solid rgba(0,0,0,.08);
+
+
+}
+
+
+
+body.light .navbar.scrolled{
+
+
+    background:rgba(255,255,255,.95);
+
+
+}
+
+
+
+
+
+/* ================= LOGO ================= */
+
+
+.logo a{
+
+
+    font-size:3rem;
+
+
+    font-weight:900;
+
+
+    text-decoration:none;
+
+
+    color:var(--main-color);
+
+
+    letter-spacing:1px;
+
+
+    position:relative;
+
+
+}
+
+
+
+.logo a::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    left:0;
+
+
+    bottom:-5px;
+
+
+    width:0;
+
+
+    height:3px;
+
+
+    background:var(--main-color);
+
+
+    transition:.4s;
+
+
+}
+
+
+
+.logo a:hover::after{
+
+
+    width:100%;
+
+
+}
+
+
+
+
+
+
+/* ================= LINKS ================= */
+
+
+.nav-links{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:2.5rem;
+
+
+    list-style:none;
+
+
+}
+
+
+
+
+.nav-links li{
+
+
+    position:relative;
+
+
+}
+
+
+
+
+.nav-links a{
+
+
+    text-decoration:none;
+
+
+    color:var(--text-color);
+
+
+    font-size:1.45rem;
+
+
+    font-weight:600;
+
+
+    white-space:nowrap;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.nav-links a::after{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    bottom:-8px;
+
+
+    left:0;
+
+
+    width:0;
+
+
+    height:3px;
+
+
+    background:var(--main-color);
+
+
+    border-radius:10px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.nav-links a:hover{
+
+
+    color:var(--main-color);
+
+
+}
+
+
+
+.nav-links a:hover::after{
+
+
+    width:100%;
+
+
+}
+
+
+
+
+
+/* ================= THEME ================= */
+
+
+.theme-btn{
+
+
+    border:none;
+
+
+    background:transparent;
+
+
+    cursor:pointer;
+
+
+    font-size:2rem!important;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.theme-btn:hover{
+
+
+    transform:rotate(25deg) scale(1.1);
+
+
+}
+
+
+
+
+
+/* ================= LOGOUT ================= */
+
+
+.logout-btn{
+
+
+    border:none;
+
+
+    background:var(--main-color)!important;
+
+
+    color:white!important;
+
+
+    padding:.9rem 2rem;
+
+
+    border-radius:50px;
+
+
+    font-size:1.3rem!important;
+
+
+    cursor:pointer;
+
+
+    transition:.35s;
+
+
+}
+
+
+
+.logout-btn:hover{
+
+
+    transform:translateY(-4px);
+
+
+    box-shadow:
+
+    0 0 25px var(--main-color);
+
+
+}
+
+
+
+
+
+
+/* ================= LANGUAGE ================= */
+
+
+.lang{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+}
+
+
+
+.lang button{
+
+
+    border:none;
+
+
+    background:none;
+
+
+    color:var(--text-color);
+
+
+    font-size:1.3rem;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+.lang button:hover,
+
+
+.active-lang{
+
+
+    color:var(--main-color)!important;
+
+
+}
+
+
+
+
+
+
+/* ================= MENU ICON ================= */
+
+
+.menu-icon{
+
+
+    display:none;
+
+
+    font-size:3rem;
+
+
+    color:var(--text-color);
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+/* ==================================================
+   LARGE SCREEN
+================================================== */
+
+
+@media(min-width:1600px){
+
+
+.navbar{
+
+
+    padding-left:10%;
+
+    padding-right:10%;
+
+
+}
+
+
+
+.nav-links{
+
+
+    gap:3rem;
+
+
+}
+
+
+}
+
+
+
+
+
+
+/* ==================================================
+   LAPTOP
+================================================== */
+
+
+@media(max-width:1300px){
+
+
+.navbar{
+
+
+    padding:1.5rem 4%;
+
+
+}
+
+
+
+.nav-links{
+
+
+    gap:1.4rem;
+
+
+}
+
+
+
+.nav-links a{
+
+
+    font-size:1.2rem;
+
+
+}
+
+
+}
+
+
+
+
+/* ==================================================
+   TABLET
+================================================== */
+
+
+@media(max-width:900px){
+
+
+.menu-icon{
+
+
+    display:block;
+
+
+}
+
+
+
+
+.nav-links{
+
+
+    position:absolute;
+
+
+    top:100%;
+
+
+    left:0;
+
+
+    width:100%;
+
+
+    background:var(--second-bg-color);
+
+
+    flex-direction:column;
+
+
+    padding:3rem 0;
+
+
+    gap:2rem;
+
+
+    opacity:0;
+
+
+    visibility:hidden;
+
+
+    transform:translateY(-40px);
+
+
+    transition:.4s;
+
+
+}
+
+
+
+
+.nav-links.active{
+
+
+    opacity:1;
+
+
+    visibility:visible;
+
+
+    transform:translateY(0);
+
+
+}
+
+
+
+
+.nav-links a{
+
+
+    font-size:1.8rem;
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+
+@media(max-width:600px){
+
+
+.logo a{
+
+
+    font-size:2rem;
+
+
+}
+
+
+
+.nav-links a{
+
+
+    font-size:1.6rem;
+
+
+}
+
+
+
+.logout-btn{
+
+
+    font-size:1.1rem!important;
+
+
+}
+
+
+
+}
+
+
+
+
+
+/* ==================================================
+   SMALL MOBILE
+================================================== */
+
+
+@media(max-width:400px){
+
+
+.logo a{
+
+
+    font-size:1.7rem;
+
+
+}
+
+
+
+.nav-links a{
+
+
+    font-size:1.4rem;
+
+
+}
+
+
+}

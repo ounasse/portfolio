@@ -1,0 +1,147 @@
+:root{
+
+    --bg-color:#f4f6f9;
+    --card-color:#ffffff;
+    --text-color:#1f2937;
+    --text-secondary:#6b7280;
+
+    --primary:#2563eb;
+    --primary-hover:#1d4ed8;
+
+    --border:#d1d5db;
+
+    --shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.dark{
+
+    --bg-color:#111827;
+    --card-color:#1f2937;
+    --text-color:#f9fafb;
+    --text-secondary:#d1d5db;
+
+    --primary:#3b82f6;
+    --primary-hover:#60a5fa;
+
+    --border:#374151;
+
+    --shadow:0 8px 20px rgba(0,0,0,.35);
+
+}
+
+.settings-page{
+
+    min-height:calc(100vh - 150px);
+
+    padding:60px 20px;
+
+    background:var(--bg-color);
+
+    transition:.3s;
+
+}
+
+.settings-page h1{
+
+    text-align:center;
+
+    color:var(--text-color);
+
+    margin-bottom:40px;
+
+    font-size:2.2rem;
+
+}
+
+.settings-card{
+
+    max-width:550px;
+
+    margin:auto;
+
+    background:var(--card-color);
+
+    border:1px solid var(--border);
+
+    border-radius:16px;
+
+    padding:30px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.settings-link{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px 20px;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:var(--text-color);
+
+    font-size:17px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.settings-link:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-color:var(--primary);
+
+    transform:translateY(-3px);
+
+}
+
+.settings-link svg{
+
+    font-size:22px;
+
+}
+
+@media(max-width:768px){
+
+    .settings-page{
+
+        padding:40px 15px;
+
+    }
+
+    .settings-card{
+
+        padding:20px;
+
+    }
+
+    .settings-page h1{
+
+        font-size:1.8rem;
+
+    }
+
+    .settings-link{
+
+        font-size:16px;
+
+        padding:14px 16px;
+
+    }
+
+}

@@ -1,0 +1,435 @@
+/* ================= CERTIFICATES ================= */
+
+
+.certificates{
+
+    width:90%;
+
+    margin:6rem auto;
+
+    padding:3rem;
+
+}
+
+
+
+/* TITLE */
+
+.certificates h1{
+
+    text-align:center;
+
+    font-size:3.8rem;
+
+    color:var(--main-color);
+
+    margin-bottom:4rem;
+
+}
+
+
+
+/* CONTAINER */
+
+.certificate-container{
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:3rem;
+
+}
+
+
+
+/* CARD */
+
+
+.certificate-card{
+
+
+    background:var(--card-color);
+
+    border-radius:20px;
+
+    padding:2rem;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px var(--shadow);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+    overflow:hidden;
+
+
+}
+
+
+
+.certificate-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 35px var(--shadow);
+
+}
+
+
+
+/* IMAGE */
+
+
+.certificate-card img{
+
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin-bottom:2rem;
+
+
+}
+
+
+
+/* TITLE */
+
+
+.certificate-card h2{
+
+
+    font-size:2.2rem;
+
+    color:var(--text-color);
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+/* ORGANIZATION */
+
+
+.certificate-card h3{
+
+
+    font-size:1.7rem;
+
+    color:var(--main-color);
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+/* DATE */
+
+
+.certificate-card p{
+
+
+    font-size:1.5rem;
+
+    color:#999;
+
+    margin-bottom:2rem;
+
+
+}
+
+
+
+/* PDF BUTTON */
+
+
+.certificate-card a{
+
+
+    display:inline-block;
+
+    padding:1.2rem 2.5rem;
+
+    background:var(--main-color);
+
+    color:white;
+
+    border-radius:30px;
+
+    font-size:1.5rem;
+
+    font-weight:600;
+
+    transition:.3s;
+
+
+}
+
+
+
+.certificate-card a:hover{
+
+
+    transform:translateY(-4px);
+
+    box-shadow:0 0 20px var(--main-color);
+
+
+}
+
+
+
+/* EMPTY */
+
+
+.certificates > p{
+
+
+    text-align:center;
+
+    font-size:1.8rem;
+
+    color:var(--text-color);
+
+
+}
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+.light .certificate-card{
+
+
+    background:#fff;
+
+    border:1px solid #ddd;
+
+
+}
+
+
+
+.light .certificate-card h2{
+
+
+    color:#222;
+
+
+}
+
+
+
+.light .certificate-card p{
+
+
+    color:#666;
+
+
+}
+
+
+
+
+
+/* ================= DARK MODE ================= */
+
+
+.dark .certificate-card{
+
+
+    background:#323946;
+
+
+}
+
+
+
+.dark .certificate-card h2{
+
+
+    color:#fff;
+
+
+}
+
+
+
+/* ================= ANIMATION ================= */
+
+
+.certificate-card{
+
+
+    animation:showCertificate .5s ease;
+
+
+}
+
+
+
+@keyframes showCertificate{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+/* ================= MEDIA ================= */
+
+
+@media(max-width:1100px){
+
+
+    .certificate-container{
+
+
+        grid-template-columns:repeat(2,1fr);
+
+
+    }
+
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+    .certificates{
+
+
+        width:95%;
+
+        padding:2rem;
+
+        margin:3rem auto;
+
+
+    }
+
+
+
+    .certificates h1{
+
+
+        font-size:3rem;
+
+
+    }
+
+
+
+    .certificate-container{
+
+
+        grid-template-columns:1fr;
+
+        gap:2rem;
+
+
+    }
+
+
+
+    .certificate-card{
+
+
+        padding:1.5rem;
+
+
+    }
+
+
+
+    .certificate-card img{
+
+
+        height:180px;
+
+
+    }
+
+
+}
+
+
+
+
+@media(max-width:480px){
+
+
+    .certificates h1{
+
+
+        font-size:2.5rem;
+
+
+    }
+
+
+
+    .certificate-card h2{
+
+
+        font-size:1.8rem;
+
+
+    }
+
+
+
+    .certificate-card h3{
+
+
+        font-size:1.5rem;
+
+
+    }
+
+
+
+    .certificate-card a{
+
+
+        width:100%;
+
+
+    }
+
+
+}

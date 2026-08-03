@@ -1,0 +1,538 @@
+{
+  "navbar": {
+    "home": "Accueil",
+    "about": "À propos",
+    "projects": "Projets",
+    "experience": "Expériences",
+    "certificates": "Certificats",
+    "contact": "Contact",
+    "articles": "Articles",
+    "login": "Connexion",
+    "dashboard": "Tableau de bord",
+    "logout": "Déconnexion"
+  },
+
+  "home": {
+    "title": "Développeuse Web Full Stack",
+    "description": "Je crée des applications web modernes et performantes.",
+    "hello": "Bonjour, je suis",
+    "downloadCV": "Télécharger mon CV",
+    "profile": "Profil",
+
+    "edit": "Modifier l'accueil",
+
+    "firstName": "Prénom",
+    "lastName": "Nom",
+
+    "specialtyFr": "Spécialité (Français)",
+    "specialtyEn": "Specialty (English)",
+
+    "descriptionFr": "Description (Français)",
+    "descriptionEn": "Description (English)",
+
+    "image": "Image de profil",
+
+    "cv": "CV PDF",
+    "cvFr": "CV Français",
+    "cvEn": "CV Anglais",
+
+    "updated": "Accueil mis à jour avec succès"
+  },
+
+  "settings": {
+    "title": "Paramètres",
+    "save": "Enregistrer les modifications",
+    "changePassword": "Changer le mot de passe"
+  },
+
+  "forgot": {
+    "title": "Mot de passe oublié",
+    "email": "Votre adresse e-mail",
+    "send": "Envoyer le lien",
+    "success": "Un lien de réinitialisation a été envoyé à votre adresse e-mail.",
+    "emailSent": "E-mail envoyé avec succès. Vérifiez votre boîte de réception.",
+    "back": "Retour à la connexion"
+  },
+
+  "login": {
+    "title": "Connexion administrateur",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "forgot": "Mot de passe oublié ?",
+    "denied": "Accès refusé",
+    "error": "Erreur de connexion",
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe"
+  },
+
+  "reset": {
+    "title": "Nouveau mot de passe",
+    "password": "Nouveau mot de passe",
+    "submit": "Modifier le mot de passe",
+    "success": "Mot de passe modifié avec succès"
+  },
+
+  "profile": {
+    "languages": "Langues",
+    "edit": "Modifier le profil",
+    "downloadCV": "Télécharger le CV"
+  },
+
+  "changePassword": {
+    "title": "Changer le mot de passe",
+    "old": "Ancien mot de passe",
+    "new": "Nouveau mot de passe",
+    "confirm": "Confirmer le nouveau mot de passe",
+    "submit": "Changer le mot de passe",
+    "confirmError": "La confirmation du mot de passe est incorrecte",
+    "success": "Mot de passe changé avec succès"
+  },
+
+ "articles": {
+
+    "title": "Articles",
+
+    "read": "Lire plus",
+
+    "search": "Rechercher un article",
+
+    "back": "Retour aux articles",
+
+    "manage": "Gérer les articles",
+
+
+    "add": "Ajouter un article",
+
+    "edit": "Modifier",
+
+    "delete": "Supprimer",
+
+    "view": "Voir",
+
+    "save": "Enregistrer",
+
+
+
+    "empty": "Aucun article disponible.",
+
+    "noArticles": "Aucun article trouvé.",
+
+    "notFound": "Article introuvable.",
+
+
+
+    "confirmDelete": "Voulez-vous supprimer cet article ?",
+
+
+
+    "added": "Article ajouté avec succès.",
+
+    "updated": "Article modifié avec succès.",
+
+    "deleted": "Article supprimé avec succès.",
+
+
+
+    "titleFr": "Titre français",
+
+    "titleEn": "Titre anglais",
+
+
+
+    "contentFr": "Contenu français",
+
+    "contentEn": "Contenu anglais",
+
+
+
+    "mainImage": "Image principale",
+
+    "changeImage": "Changer l'image principale",
+
+
+
+    "modify": "Modifier l'article",
+
+
+
+    "table": "Tableau",
+
+    "row": "Ligne",
+
+    "column": "Colonne",
+
+
+
+    "addRow": "Ajouter une ligne",
+
+    "deleteRow": "Supprimer une ligne",
+
+    "addColumn": "Ajouter une colonne",
+
+    "deleteColumn": "Supprimer une colonne",
+    "admin":"Administrateur",
+    "articleLink":"Lien de l'article",
+    "openFile":"Ouvrir le fichier",
+
+
+
+    "deleteTable": "Supprimer le tableau",
+
+
+
+    "textImage": "Image dans le texte",
+
+    "uploadImage": "Télécharger une image",
+
+
+
+    "bold": "Gras",
+
+    "italic": "Italique",
+
+    "fontSize": "Taille du texte",
+
+    "color": "Couleur du texte",
+
+
+
+    "alignLeft": "Aligner à gauche",
+
+    "alignCenter": "Centrer",
+
+    "alignRight": "Aligner à droite",
+
+    "link": "Lien de l'article",
+
+    "author": "Auteur",
+    "updateError": "Erreur lors de la modification",
+    "imageUploaded": "Image ajoutée avec succès",
+
+    "french": "Français",
+
+    "english": "Anglais",
+
+  
+
+  "file": "Fichier PDF / Word / TXT",
+
+"imageFr": "Image française",
+  "imageEn": "Image anglaise",
+    "loading": "Chargement..."
+
+},
+    "certificates": {
+    "title": "Mes certifications",
+    "manage": "Gestion des certificats",
+    "add": "Ajouter un certificat",
+    "edit": "Modifier le certificat",
+    "delete": "Supprimer",
+
+    "titleFr": "Titre français",
+    "titleEn": "Titre anglais",
+
+    "organizationFr": "Organisation française",
+    "organizationEn": "Organisation anglaise",
+
+    "issueDate": "Date d'obtention",
+
+    "image": "Image",
+    "pdf": "Certificat PDF",
+
+    "currentImage": "Image actuelle",
+    "newImage": "Nouvelle image",
+
+    "currentPdf": "PDF actuel",
+    "newPdf": "Nouveau PDF",
+
+    "view": "📄 Voir le certificat",
+
+    "save": "Enregistrer",
+
+    "empty": "Aucun certificat disponible.",
+
+    "confirmDelete": "Voulez-vous supprimer ce certificat ?",
+
+    "added": "Certificat ajouté avec succès",
+    "updated": "Certificat modifié avec succès",
+    "deleted": "Certificat supprimé avec succès",
+
+    "search": "Rechercher un article...",
+
+
+    "read": "Lire plus",
+
+    "author": "Auteur"
+  },
+
+  "contact": {
+    "title": "Contact",
+    "subtitle": "N'hésitez pas à me contacter pour toute question ou collaboration.",
+    "name": "Nom complet",
+    "email": "Adresse e-mail",
+    "subject": "Sujet",
+    "message": "Votre message",
+    "send": "Envoyer",
+    "sending": "Envoi...",
+    "sent": "Message envoyé avec succès",
+    "error": "Erreur lors de l'envoi"
+  },
+
+  "dashboard": {
+    "title": "Tableau de bord",
+
+    "admin": "Administrateur",
+
+    "profile": "Mon profil",
+    "settings": "Paramètres",
+
+    "projects": "Projets",
+    "articles": "Articles",
+    "messages": "Messages",
+    "certificates": "Certificats",
+    "experiences": "Expériences",
+
+    "totalProjects": "Total des projets",
+    "totalArticles": "Total des articles",
+    "totalMessages": "Total des messages",
+    "totalCertificates": "Total des certificats",
+    "totalExperiences": "Total des expériences",
+
+    "manageArticles": "Gérer les articles",
+    "manageMessages": "Gérer les messages",
+
+    "statistics": "Statistiques",
+    "welcome": "Bienvenue"
+  },
+
+  "admin": {
+    "title": "Administrateur",
+    "settings": "Paramètres"
+  },
+
+  "pagination": {
+    "previous": "Précédent",
+    "next": "Suivant"
+  },
+
+  "common": {
+    "loading": "Chargement...",
+    "success": "Succès",
+    "error": "Erreur",
+    "cancel": "Annuler",
+    "yes": "Oui",
+    "no": "Non",
+    "save": "Enregistrer"
+  },
+
+  "loading": {
+    "text": "Chargement..."
+  },
+"projects": {
+  "title": "Mes projets",
+  "manage": "Gestion des projets",
+
+  "all": "Tous",
+
+  "search": "🔍 Rechercher un projet...",
+
+  "empty": "Aucun projet trouvé.",
+
+  "details": "Détails",
+  "demo": "Démo",
+  "github": "GitHub",
+  "pdf": "PDF",
+  "video": "Vidéo",
+
+  "add": "Ajouter un projet",
+  "edit": "Modifier le projet",
+  "delete": "Supprimer",
+  "save": "Enregistrer",
+  "view": "Voir",
+
+  "titleFr": "Titre français",
+  "titleEn": "Titre anglais",
+
+  "descriptionFr": "Description française",
+  "descriptionEn": "Description anglaise",
+
+  "technologies": "Technologies",
+
+  "image": "Image du projet",
+  "mainImage": "Image principale",
+
+  "currentImage": "Image actuelle",
+  "newImage": "Nouvelle image",
+
+  "gallery": "Galerie d'images",
+  "currentGallery": "Galerie actuelle",
+  "newGallery": "Ajouter des images",
+
+  "githubLink": "Lien GitHub",
+  "demoLink": "Lien de démonstration",
+
+  "pdfFile": "Fichier PDF",
+  "currentPdf": "PDF actuel",
+  "newPdf": "Nouveau PDF",
+  "openPdf": "Ouvrir le PDF",
+
+  "videoFile": "Vidéo",
+  "currentVideo": "Vidéo actuelle",
+  "newVideo": "Nouvelle vidéo",
+
+  "preview": "Aperçu",
+
+  "added": "Projet ajouté avec succès.",
+  "updated": "Projet modifié avec succès.",
+  "deleted": "Projet supprimé avec succès.",
+
+  "confirmDelete": "Voulez-vous supprimer ce projet ?",
+
+  "adding": "Ajout...",
+
+  "french": "Français",
+  "english": "Anglais",
+  "back": "Retour",
+"description": "Description",
+"documentation": "Documentation",
+"visitDemo": "Voir la démo",
+"related": "Projets similaires"
+},
+
+  "editor": {
+    "bold": "Gras",
+    "italic": "Italique",
+    "underline": "Souligné",
+
+    "heading": "Titre",
+
+    "alignLeft": "Aligner à gauche",
+    "alignCenter": "Centrer",
+    "alignRight": "Aligner à droite",
+
+    "color": "Couleur",
+
+    "table": "Tableau"
+  },
+
+  "logout": {
+    "confirm": "Êtes-vous sûr de vouloir vous déconnecter ?"
+  },
+
+  "messages": {
+    "manage": "Gestion des messages",
+
+    "empty": "Aucun message disponible",
+
+    "markRead": "Marquer comme lu",
+    "reply": "Répondre",
+
+    "delete": "Supprimer",
+
+    "deleted": "Message supprimé avec succès",
+
+    "confirmDelete": "Voulez-vous vraiment supprimer ce message ?"
+  },
+
+  "experience": {
+    "title": "Expérience",
+
+    "manage": "Gestion des expériences",
+
+    "add": "Ajouter une expérience",
+
+    "edit": "Modifier",
+
+    "delete": "Supprimer",
+
+    "present": "Présent",
+
+    "empty": "Aucune expérience disponible",
+
+    "confirmDelete": "Voulez-vous supprimer cette expérience ?",
+
+    "deleted": "Expérience supprimée avec succès",
+
+    "added": "Expérience ajoutée avec succès",
+
+    "updated": "Expérience modifiée avec succès",
+
+    "position": "Poste",
+
+    "company": "Entreprise",
+
+    "location": "Lieu",
+
+    "description": "Description",
+
+    "current": "Poste actuel",
+
+    "startDate": "Date de début",
+
+    "endDate": "Date de fin",
+
+    "skills": "Compétences",
+
+    "placeholderSkills": "React, Node.js, MongoDB",
+
+    "titleFr": "Poste (Français)",
+    "titleEn": "Poste (Anglais)",
+
+    "companyFr": "Entreprise (Français)",
+    "companyEn": "Entreprise (Anglais)",
+
+    "french": "Français",
+    "english": "Anglais",
+
+    "save": "Enregistrer"
+  },
+    "notFound": {
+    "title": "Page introuvable",
+    "description": "Désolé, cette page n'existe pas.",
+    "button": "Retour à l'accueil"
+  },
+
+  "about": {
+    "title": "À propos",
+    "edit": "Modifier À propos",
+
+    "info": "Informations",
+
+    "firstName": "Prénom",
+    "lastName": "Nom",
+
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "address": "Adresse",
+
+    "languages": "Langues",
+
+    "social": "Réseaux sociaux",
+
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+
+    "diplomaFr": "Diplôme (Français)",
+    "diplomaEn": "Diplôme (Anglais)",
+
+    "descriptionFr": "Description (Français)",
+    "descriptionEn": "Description (Anglais)",
+
+    "french": "Français",
+    "english": "Anglais",
+
+    "save": "Enregistrer",
+
+    "updated": "À propos modifié avec succès"
+  },
+
+  "footer": {
+    "navigation": "Navigation",
+    "follow": "Suivez-moi",
+    "copyright": "Tous droits réservés.",
+    "createdBy": "Créé par BOULAACHE Karima"
+  }
+}

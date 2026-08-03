@@ -1,0 +1,306 @@
+.loading-overlay{
+
+    position:fixed;
+    inset:0;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    background:var(--bg-color);
+
+    z-index:99999;
+}
+
+.loader{
+
+    position:relative;
+
+    width:140px;
+    height:140px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Cercle OM */
+
+.center-circle{
+
+    width:80px;
+    height:80px;
+
+    border-radius:50%;
+
+    background:var(--main-color);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+
+    font-size:2.8rem;
+    font-weight:700;
+
+    box-shadow:
+    0 0 20px var(--main-color),
+    0 0 45px rgba(0,171,240,.4);
+
+     animation:
+        pulse 1.5s ease-in-out infinite,
+        glow 1.2s ease-in-out infinite alternate;
+
+    z-index:2;
+}
+
+/* Anneau */
+
+.orbit{
+
+    position:absolute;
+
+    width:130px;
+    height:130px;
+
+    border-radius:50%;
+
+    border:3px solid var(--main-color);
+
+    
+
+    animation:rotate 1.8s linear infinite;
+}
+
+/* Boule */
+
+.orbit::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-8px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:18px;
+    height:18px;
+
+    border-radius:50%;
+
+    background:var(--main-color);
+
+    box-shadow:
+    0 0 15px var(--main-color),
+    0 0 35px var(--main-color);
+}
+
+/* Texte */
+
+.loading-text{
+
+    margin-top:35px;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    background:linear-gradient(
+        90deg,
+        rgba(255,255,255,.15) 0%,
+        rgba(255,255,255,.15) 35%,
+        var(--main-color) 50%,
+        rgba(255,255,255,.15) 65%,
+        rgba(255,255,255,.15) 100%
+    );
+
+    background-size:300% 100%;
+
+    -webkit-background-clip:text;
+    background-clip:text;
+
+    color:transparent;
+
+    animation:loadingLight 1.2s linear infinite;
+
+}
+
+
+/* Points */
+
+.dots span{
+
+    opacity:0;
+
+    animation:dots 1.4s infinite;
+}
+
+.dots span:nth-child(1){
+
+    animation-delay:0s;
+}
+
+.dots span:nth-child(2){
+
+    animation-delay:.2s;
+}
+
+.dots span:nth-child(3){
+
+    animation-delay:.4s;
+}
+
+/* Animations */
+
+@keyframes rotate{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+@keyframes pulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+@keyframes textFade{
+
+    0%,100%{
+
+        opacity:.4;
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        opacity:1;
+        transform:translateY(-4px);
+
+    }
+
+}
+
+@keyframes dots{
+
+    0%,20%{
+
+        opacity:0;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:0;
+
+    }
+
+}
+.loading-text{
+
+    margin-top:35px;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    background:linear-gradient(
+        90deg,
+        rgba(255,255,255,.25) 0%,
+        var(--main-color) 50%,
+        rgba(255,255,255,.25) 100%
+    );
+
+    background-size:220% auto;
+
+    -webkit-background-clip:text;
+    background-clip:text;
+
+    color:transparent;
+
+    animation:shine 2s linear infinite;
+
+}
+
+@keyframes shine{
+
+    from{
+
+        background-position:-220% center;
+
+    }
+
+    to{
+
+        background-position:220% center;
+
+    }
+
+}
+@keyframes loadingLight{
+
+    from{
+
+        background-position:-250% 0;
+
+    }
+
+    to{
+
+        background-position:250% 0;
+
+    }
+
+}
+@keyframes glow{
+
+    from{
+
+        box-shadow:
+        0 0 15px var(--main-color),
+        0 0 30px var(--main-color);
+
+    }
+
+    to{
+
+        box-shadow:
+        0 0 35px var(--main-color),
+        0 0 70px var(--main-color);
+
+    }
+
+}

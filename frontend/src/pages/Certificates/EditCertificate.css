@@ -1,0 +1,368 @@
+/* ================= EDIT CERTIFICATE ================= */
+
+
+.edit-certificate{
+
+    max-width:900px;
+
+    margin:6rem auto;
+
+    padding:3rem;
+
+    background:var(--second-bg-color);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 10px 30px var(--shadow);
+
+    animation:fadeIn .5s ease;
+
+}
+
+
+
+/* TITLE */
+
+.edit-certificate h1{
+
+    text-align:center;
+
+    font-size:3.5rem;
+
+    color:var(--main-color);
+
+    margin-bottom:3rem;
+
+}
+
+
+
+/* FORM */
+
+
+.edit-certificate form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.5rem;
+
+}
+
+
+
+/* INPUTS */
+
+
+.edit-certificate input{
+
+    width:100%;
+
+    padding:1.3rem;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    background:var(--bg-color);
+
+    color:var(--text-color);
+
+    font-size:1.6rem;
+
+    transition:.3s;
+
+}
+
+
+
+.edit-certificate input::placeholder{
+
+    color:#999;
+
+}
+
+
+
+.edit-certificate input:focus{
+
+    border-color:var(--main-color);
+
+    box-shadow:0 0 15px rgba(0,171,240,.25);
+
+}
+
+
+
+/* DATE */
+
+.edit-certificate input[type="date"]{
+
+    cursor:pointer;
+
+}
+
+
+
+/* LABEL */
+
+
+.edit-certificate label{
+
+    font-size:1.6rem;
+
+    font-weight:600;
+
+    color:var(--text-color);
+
+    margin-top:1rem;
+
+}
+
+
+
+/* FILE */
+
+
+.edit-certificate input[type="file"]{
+
+    background:var(--bg-color);
+
+    padding:1rem;
+
+}
+
+
+
+/* IMAGE PREVIEW */
+
+
+.preview{
+
+    width:300px;
+
+    height:200px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    margin:1rem auto;
+
+    display:block;
+
+    box-shadow:0 10px 20px var(--shadow);
+
+    transition:.3s;
+
+}
+
+
+
+.preview:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* BUTTON */
+
+
+.edit-certificate button{
+
+    margin-top:2rem;
+
+    padding:1.5rem;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:var(--main-color);
+
+    color:white;
+
+    font-size:1.7rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.edit-certificate button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px var(--main-color);
+
+}
+
+
+
+.edit-certificate button:active{
+
+    transform:scale(.98);
+
+}
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+.light .edit-certificate{
+
+    background:#fff;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.light .edit-certificate input{
+
+    background:#f8f9fa;
+
+    color:#222;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.light .edit-certificate label{
+
+    color:#222;
+
+}
+
+
+
+
+
+/* ================= DARK MODE ================= */
+
+
+.dark .edit-certificate{
+
+    background:#1f242d;
+
+}
+
+
+
+.dark .edit-certificate input{
+
+    background:#323946;
+
+    color:white;
+
+}
+
+
+
+/* ================= ANIMATION ================= */
+
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ================= MEDIA ================= */
+
+
+@media(max-width:768px){
+
+
+    .edit-certificate{
+
+        width:95%;
+
+        margin:3rem auto;
+
+        padding:2rem;
+
+    }
+
+
+
+    .edit-certificate h1{
+
+        font-size:2.8rem;
+
+    }
+
+
+
+    .preview{
+
+        width:100%;
+
+        height:200px;
+
+    }
+
+
+
+}
+
+
+
+@media(max-width:480px){
+
+
+    .edit-certificate{
+
+        padding:1.5rem;
+
+    }
+
+
+
+    .edit-certificate h1{
+
+        font-size:2.4rem;
+
+    }
+
+
+
+    .edit-certificate button{
+
+        font-size:1.5rem;
+
+    }
+
+
+}

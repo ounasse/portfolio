@@ -1,0 +1,373 @@
+/* ================= EDIT EXPERIENCE ================= */
+
+.edit-experience{
+
+    max-width:900px;
+
+    margin:6rem auto;
+
+    padding:3rem;
+
+    background:var(--second-bg-color);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 10px 30px var(--shadow);
+
+    animation:fadeIn .5s ease;
+
+}
+
+
+
+/* TITLE */
+
+.edit-experience h1{
+
+    text-align:center;
+
+    font-size:3.5rem;
+
+    color:var(--main-color);
+
+    margin-bottom:3rem;
+
+}
+
+
+
+.edit-experience h2{
+
+    margin-top:2rem;
+
+    font-size:2rem;
+
+    color:var(--main-color);
+
+    border-bottom:2px solid var(--main-color);
+
+    padding-bottom:.8rem;
+
+}
+
+
+
+/* FORM */
+
+.edit-experience form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.5rem;
+
+}
+
+
+
+/* INPUTS */
+
+.edit-experience input,
+.edit-experience textarea{
+
+    width:100%;
+
+    padding:1.3rem;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    background:var(--bg-color);
+
+    color:var(--text-color);
+
+    font-size:1.6rem;
+
+    transition:.3s;
+
+}
+
+
+
+.edit-experience textarea{
+
+    min-height:150px;
+
+    resize:vertical;
+
+}
+
+
+
+.edit-experience input::placeholder,
+.edit-experience textarea::placeholder{
+
+    color:#999;
+
+}
+
+
+
+.edit-experience input:focus,
+.edit-experience textarea:focus{
+
+    border-color:var(--main-color);
+
+    box-shadow:0 0 15px rgba(0,171,240,.25);
+
+}
+
+
+
+/* DATE + LABEL */
+
+.edit-experience label{
+
+    color:var(--text-color);
+
+    font-size:1.6rem;
+
+    font-weight:600;
+
+}
+
+
+
+/* CHECKBOX */
+
+.checkbox{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:1rem;
+
+    cursor:pointer;
+
+}
+
+
+
+.checkbox input{
+
+    width:20px;
+
+    height:20px;
+
+    cursor:pointer;
+
+}
+
+
+
+/* BUTTON */
+
+.edit-experience button{
+
+    margin-top:2rem;
+
+    padding:1.5rem;
+
+    border-radius:30px;
+
+    border:none;
+
+    background:var(--main-color);
+
+    color:white;
+
+    font-size:1.7rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.edit-experience button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 20px var(--main-color);
+
+}
+
+
+
+.edit-experience button:active{
+
+    transform:scale(.98);
+
+}
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+.light .edit-experience{
+
+    background:#fff;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.light .edit-experience input,
+.light .edit-experience textarea{
+
+    background:#f8f9fa;
+
+    color:#222;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+/* ================= DARK MODE ================= */
+
+
+.dark .edit-experience{
+
+    background:#1f242d;
+
+}
+
+
+
+.dark .edit-experience input,
+.dark .edit-experience textarea{
+
+    background:#323946;
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.12);
+
+}
+
+
+
+/* ================= ANIMATION ================= */
+
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+/* ================= MEDIA ================= */
+
+
+@media(max-width:768px){
+
+
+    .edit-experience{
+
+        margin:3rem 1.5rem;
+
+        padding:2rem;
+
+    }
+
+
+
+    .edit-experience h1{
+
+        font-size:2.8rem;
+
+    }
+
+
+
+    .edit-experience h2{
+
+        font-size:1.8rem;
+
+    }
+
+
+
+    .edit-experience input,
+    .edit-experience textarea{
+
+        font-size:1.4rem;
+
+        padding:1.1rem;
+
+    }
+
+
+
+    .edit-experience button{
+
+        font-size:1.5rem;
+
+        padding:1.2rem;
+
+    }
+
+
+}
+
+
+@media(max-width:450px){
+
+
+    .edit-experience{
+
+        margin:2rem 1rem;
+
+        padding:1.5rem;
+
+    }
+
+
+
+    .edit-experience h1{
+
+        font-size:2.3rem;
+
+    }
+
+
+
+    .checkbox{
+
+        font-size:1.4rem;
+
+    }
+
+
+}

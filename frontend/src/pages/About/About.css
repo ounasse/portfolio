@@ -1,0 +1,155 @@
+.about{
+
+    min-height:100vh;
+
+    padding:10rem 9% 4rem;
+
+    text-align:center;
+
+}
+
+
+
+.about-container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+/* À propos */
+
+.about-title{
+
+    font-size:4.5rem;
+
+    margin-bottom:4rem;
+
+    color:var(--main-color);
+
+}
+
+
+
+/* IMAGE */
+
+.about-image img{
+
+
+    width:300px;
+
+    height:300px;
+
+
+    object-fit:cover;
+
+
+    border-radius:25px;
+
+
+    border:5px solid var(--main-color);
+
+
+    box-shadow:0 0 35px var(--main-color);
+
+
+    transition:.4s;
+
+}
+
+
+.about-image img:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* NAME */
+
+
+.about-name{
+
+    margin-top:3rem;
+
+    font-size:3.8rem;
+
+    font-weight:700;
+
+}
+
+
+
+/* SPECIALITY */
+
+
+.about-speciality{
+
+    margin-top:1rem;
+
+    font-size:2.5rem;
+
+    color:var(--main-color);
+
+}
+
+
+
+/* DESCRIPTION */
+
+
+.about-description{
+
+    margin:3rem auto;
+
+    max-width:700px;
+
+    font-size:1.7rem;
+
+    line-height:1.8;
+
+}
+
+
+
+/* INFO */
+
+
+.info{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:1.5rem;
+    margin-top:3rem;
+}
+
+
+.info p{
+
+    width:100%;
+    max-width:500px;
+
+    padding:1.5rem 2rem;
+
+    border-radius:15px;
+
+    background:rgba(0,171,240,.1);
+
+    font-size:1.6rem;
+
+    text-align:left;
+
+}
+
+
+.info strong{
+
+    color:var(--main-color);
+
+    margin-right:10px;
+
+}

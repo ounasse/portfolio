@@ -1,0 +1,31 @@
+.admin-layout{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+.admin-content{
+
+    flex:1;
+
+    margin-left:270px;
+
+    padding:40px;
+
+    transition:.35s;
+
+}
+
+@media(max-width:768px){
+
+.admin-content{
+
+    margin-left:0;
+
+    padding:20px;
+
+}
+
+}

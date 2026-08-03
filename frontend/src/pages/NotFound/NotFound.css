@@ -1,0 +1,101 @@
+.not-found{
+
+    min-height:80vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+
+
+.not-found h1{
+
+    font-size:120px;
+
+    color:var(--main-color);
+
+    margin:0;
+
+}
+
+
+
+.not-found h2{
+
+    font-size:35px;
+
+    color:var(--text-color);
+
+}
+
+
+
+.not-found p{
+
+    color:var(--text-color);
+
+    opacity:.7;
+
+}
+
+
+
+.home-btn{
+
+    margin-top:20px;
+
+    background:var(--main-color);
+
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:25px;
+
+    text-decoration:none;
+
+    transition:.3s ease;
+
+    box-shadow:0 6px 20px var(--shadow);
+
+    display:inline-block;
+
+    animation:pulseBtn 2s ease-in-out infinite;
+
+}
+
+
+
+.home-btn:hover{
+
+    animation-play-state:paused;
+
+    transform:translateY(-4px) scale(1.08);
+
+    box-shadow:0 10px 25px var(--shadow);
+
+}
+
+@keyframes pulseBtn{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.06);
+
+    }
+
+}

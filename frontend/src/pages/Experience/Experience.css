@@ -1,0 +1,473 @@
+/* ================= EXPERIENCE ================= */
+
+.experience{
+
+    max-width:1100px;
+
+    margin:6rem auto;
+
+    padding:3rem;
+
+}
+
+
+
+/* TITLE */
+
+.experience h1{
+
+    text-align:center;
+
+    font-size:3.8rem;
+
+    color:var(--main-color);
+
+    margin-bottom:5rem;
+
+}
+
+
+
+/* ================= TIMELINE ================= */
+
+
+.timeline{
+
+    position:relative;
+
+    padding-left:4rem;
+
+}
+
+
+
+/* LINE */
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:15px;
+
+    top:0;
+
+    width:3px;
+
+    height:100%;
+
+    background:var(--main-color);
+
+}
+
+
+
+/* ITEM */
+
+
+.timeline-item{
+
+    position:relative;
+
+    margin-bottom:4rem;
+
+    animation:fadeUp .5s ease;
+
+}
+
+
+
+/* CIRCLE */
+
+
+.circle{
+
+    position:absolute;
+
+    left:-4rem;
+
+    top:20px;
+
+    width:30px;
+
+    height:30px;
+
+    background:var(--main-color);
+
+    border-radius:50%;
+
+    border:5px solid var(--bg-color);
+
+    box-shadow:0 0 15px var(--main-color);
+
+}
+
+
+
+/* CARD */
+
+
+.experience-card{
+
+    background:var(--second-bg-color);
+
+    padding:2.5rem;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 10px 30px var(--shadow);
+
+    transition:.3s;
+
+}
+
+
+
+.experience-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px var(--shadow);
+
+}
+
+
+
+/* TEXT */
+
+
+.experience-card h2{
+
+    color:var(--main-color);
+
+    font-size:2.5rem;
+
+    margin-bottom:1rem;
+
+}
+
+
+
+.experience-card h3{
+
+    color:var(--text-color);
+
+    font-size:2rem;
+
+    margin-bottom:1rem;
+
+}
+
+
+
+.experience-card p{
+
+    color:var(--text-color);
+
+    font-size:1.6rem;
+
+    line-height:1.7;
+
+    margin:1rem 0;
+
+}
+
+
+
+.date{
+
+    opacity:.8;
+
+}
+
+
+
+/* SKILLS */
+
+
+.skills{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:1rem;
+
+    margin-top:2rem;
+
+}
+
+
+
+.skills span{
+
+    background:var(--main-color);
+
+    color:white;
+
+    padding:.8rem 1.5rem;
+
+    border-radius:20px;
+
+    font-size:1.4rem;
+
+    transition:.3s;
+
+}
+
+
+
+.skills span:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 5px 15px var(--main-color);
+
+}
+
+
+
+/* EMPTY */
+
+.experience>p{
+
+    text-align:center;
+
+    font-size:1.8rem;
+
+    color:var(--text-color);
+
+}
+
+
+
+/* ================= LIGHT MODE ================= */
+
+
+.light .experience-card{
+
+    background:#ffffff;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+.light .experience-card h3{
+
+    color:#222;
+
+}
+
+
+
+/* ================= DARK MODE ================= */
+
+
+.dark .experience-card{
+
+    background:#1f242d;
+
+}
+
+
+
+.dark .experience-card p{
+
+    color:#ededed;
+
+}
+
+
+
+/* ================= ANIMATION ================= */
+
+
+@keyframes fadeUp{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+/* ================= TABLET ================= */
+
+
+@media(max-width:768px){
+
+
+    .experience{
+
+        padding:2rem;
+
+        margin:4rem auto;
+
+    }
+
+
+
+    .experience h1{
+
+        font-size:3rem;
+
+        margin-bottom:3rem;
+
+    }
+
+
+
+    .timeline{
+
+        padding-left:3rem;
+
+    }
+
+
+
+    .timeline::before{
+
+        left:10px;
+
+    }
+
+
+
+    .circle{
+
+        left:-3rem;
+
+        width:25px;
+
+        height:25px;
+
+    }
+
+
+
+    .experience-card{
+
+        padding:2rem;
+
+    }
+
+
+
+    .experience-card h2{
+
+        font-size:2rem;
+
+    }
+
+
+
+    .experience-card h3{
+
+        font-size:1.7rem;
+
+    }
+
+
+
+    .experience-card p{
+
+        font-size:1.4rem;
+
+    }
+
+}
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:450px){
+
+
+    .experience{
+
+        padding:1.5rem;
+
+    }
+
+
+
+    .experience h1{
+
+        font-size:2.5rem;
+
+    }
+
+
+
+    .timeline{
+
+        padding-left:2.5rem;
+
+    }
+
+
+
+    .timeline::before{
+
+        left:7px;
+
+    }
+
+
+
+    .circle{
+
+        left:-2.5rem;
+
+        width:20px;
+
+        height:20px;
+
+        border-width:3px;
+
+    }
+
+
+
+    .experience-card{
+
+        padding:1.5rem;
+
+        border-radius:15px;
+
+    }
+
+
+
+    .skills span{
+
+        font-size:1.2rem;
+
+        padding:.6rem 1rem;
+
+    }
+
+}

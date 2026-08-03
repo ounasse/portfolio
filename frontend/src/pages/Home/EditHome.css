@@ -1,0 +1,288 @@
+/* ================= EDIT HOME ================= */
+
+.edit-home{
+
+    max-width:900px;
+
+    margin:40px auto;
+
+    padding:35px;
+
+    background:var(--second-bg-color);
+
+    color:var(--text-color);
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 40px var(--shadow);
+
+    backdrop-filter:blur(10px);
+
+    animation:showForm .5s ease;
+
+}
+
+
+/* TITLE */
+
+.edit-home h1{
+
+    text-align:center;
+
+    color:var(--main-color);
+
+    font-size:3.5rem;
+
+    margin-bottom:30px;
+
+}
+
+
+
+/* FORM */
+
+.edit-home form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+.edit-home h2{
+
+    color:var(--main-color);
+
+    font-size:2.2rem;
+
+    margin-top:15px;
+
+}
+
+
+
+/* INPUT */
+
+.edit-home input,
+.edit-home textarea{
+
+
+    width:100%;
+
+    padding:14px 18px;
+
+    background:transparent;
+
+    color:var(--text-color);
+
+    border:2px solid rgba(128,128,128,.3);
+
+    border-radius:12px;
+
+    font-size:1.6rem;
+
+    transition:.3s;
+
+
+}
+
+
+
+.edit-home input::placeholder,
+.edit-home textarea::placeholder{
+
+    color:#999;
+
+}
+
+
+
+.edit-home input:focus,
+.edit-home textarea:focus{
+
+    border-color:var(--main-color);
+
+    box-shadow:
+    0 0 15px rgba(0,171,240,.3);
+
+    transform:translateY(-2px);
+
+}
+
+
+
+.edit-home textarea{
+
+    resize:none;
+
+    min-height:150px;
+
+}
+
+
+
+/* LABEL */
+
+.edit-home label{
+
+    font-size:1.6rem;
+
+    font-weight:600;
+
+    color:var(--text-color);
+
+}
+
+
+
+/* IMAGE PREVIEW */
+
+
+.preview{
+
+    width:220px;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    margin:15px auto;
+
+    display:block;
+
+    border:4px solid var(--main-color);
+
+    box-shadow:
+
+    0 0 25px var(--main-color);
+
+    animation:imagePulse 2s infinite;
+
+}
+
+
+
+/* BUTTON */
+
+
+.edit-home button{
+
+    padding:15px;
+
+    background:var(--main-color);
+
+    color:white;
+
+    border:none;
+
+    border-radius:30px;
+
+    font-size:1.8rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+
+
+.edit-home button:hover{
+
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 0 30px var(--main-color);
+
+}
+
+
+/* ================= ANIMATION ================= */
+
+
+@keyframes showForm{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+@keyframes imagePulse{
+
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+
+    50%{
+
+        transform:scale(1.05);
+
+    }
+
+}
+
+
+
+/* ================= MOBILE ================= */
+
+
+@media(max-width:768px){
+
+
+    .edit-home{
+
+        margin:20px;
+
+        padding:20px;
+
+    }
+
+
+    .edit-home h1{
+
+        font-size:2.8rem;
+
+    }
+
+
+    .preview{
+
+        width:180px;
+
+        height:180px;
+
+    }
+
+}

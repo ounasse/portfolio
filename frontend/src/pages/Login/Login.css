@@ -1,0 +1,231 @@
+/* ================= LOGIN ================= */
+
+.login-container{
+
+    width:100%;
+    max-width:450px;
+
+    margin:7rem auto;
+    padding:3rem;
+
+    background:var(--second-bg-color);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    
+
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+
+}
+
+.login-container h1{
+
+    text-align:center;
+
+    font-size:3rem;
+
+    color:var(--main-color);
+
+    margin-bottom:2.5rem;
+
+}
+
+.login-container form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:1.5rem;
+
+}
+
+.login-container input{
+
+    width:100%;
+
+    padding:1.2rem 1.4rem;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    
+
+    background:var(--bg-color);
+
+    color:var(--text-color);
+
+    font-size:1.6rem;
+
+    transition:.3s;
+
+    outline:none;
+
+}
+
+.login-container input:focus{
+
+    border-color:var(--main-color);
+
+    box-shadow:0 0 15px rgba(0,171,240,.25);
+
+}
+
+/* PASSWORD */
+
+.password-field{
+
+    position:relative;
+
+    width:100%;
+
+}
+
+.password-field input{
+
+    padding-right:55px;
+
+}
+
+.toggle-password{
+
+    position:absolute;
+
+    top:50%;
+
+    right:15px;
+
+    transform:translateY(-50%);
+
+    border:none;
+
+    background:transparent;
+
+    cursor:pointer;
+
+    color:var(--main-color);
+
+    font-size:2rem;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:.3s;
+
+}
+
+.toggle-password:hover{
+
+    transform:translateY(-50%) scale(1.15);
+
+    color:#fff;
+
+}
+
+/* BUTTON */
+
+.login-container button[type="submit"]{
+
+    padding:1.3rem;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:var(--main-color);
+
+    color:#fff;
+
+    font-size:1.7rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.login-container button[type="submit"]:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 0 20px var(--main-color);
+
+}
+
+/* FORGOT */
+
+.forgot-link{
+
+    text-align:center;
+
+    color:var(--main-color);
+
+    font-size:1.4rem;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.forgot-link:hover{
+
+    color:#fff;
+
+}
+
+/* ERROR */
+
+.error{
+
+    margin-top:1.5rem;
+
+    text-align:center;
+
+    color:#ff4d4d;
+
+    font-size:1.5rem;
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.login-container{
+
+    width:92%;
+
+    margin:4rem auto;
+
+    padding:2rem;
+
+}
+
+.login-container h1{
+
+    font-size:2.5rem;
+
+}
+
+.login-container input{
+
+    font-size:1.5rem;
+
+}
+
+.login-container button[type="submit"]{
+
+    font-size:1.6rem;
+
+}
+
+}
